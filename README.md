@@ -78,13 +78,14 @@ PC / External Device
 
 ```text
 유지민_20260427_UART_LOOPBACK/
-└── 유지민_20260427_UART_LOOPBACK_소스코드/
-    └── new/
-        ├── uart_loopback.v
-        ├── uart.v
-        ├── uart_rx.v
-        ├── uart_tx.v
-        └── baud_tick_gen.v
+├── 유지민_20260427_UART_LOOPBACK_소스코드/
+│   └── new/
+│       ├── uart_loopback.v
+│       ├── uart.v
+│       ├── uart_rx.v
+│       ├── uart_tx.v
+│       └── baud_tick_gen.v
+└── 유지민_20260427_UART_LOOPBACK_발표자료.pptx
 ```
 
 ## 사용 방법
